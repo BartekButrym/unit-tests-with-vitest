@@ -26,7 +26,7 @@ Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
 
 1.  Clone the repository to your local machine:
     ```bash
-    git clone <repository-url>
+    git clone https://github.com/BartekButrym/unit-tests-with-vitest
     ```
 2.  Navigate into the project directory:
     ```bash
